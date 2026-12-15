@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Work Sans", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: "Anton", sans-serif;
+    letter-spacing: 0.04em;
+  }
+}

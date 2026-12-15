@@ -1,0 +1,32 @@
+[
+  {
+    "channel_id": "UC_KIDS_SCIENCE",
+    "title": "SciKids Explorer",
+    "description": "Kid-friendly space and science lessons."
+  },
+  {
+    "channel_id": "UC_MATH_FUN",
+    "title": "Math Playground",
+    "description": "Visual math lessons for elementary learners."
+  },
+  {
+    "channel_id": "UC_ANIMAL_CLUB",
+    "title": "Junior Wildlife",
+    "description": "Animal documentaries for kids."
+  },
+  {
+    "channel_id": "UC_PRANK_BRO",
+    "title": "Prank Bros",
+    "description": "Wild prank and challenge videos."
+  },
+  {
+    "channel_id": "UC_PRANK_KIDS_FAKE",
+    "title": "Prank Bros Daily",
+    "description": "Daily prank highlights and clips."
+  },
+  {
+    "channel_id": "UC_GAMING_NIGHT",
+    "title": "NightOwl Gaming",
+    "description": "Late night horror and survival gaming streams."
+  }
+]
